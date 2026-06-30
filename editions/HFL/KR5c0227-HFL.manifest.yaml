@@ -1,0 +1,39 @@
+canonical_identifier: bkk:krp/KR5c0227/HFL/v1
+canonical_location: https://kanripo.org/bkk/KR5c0227/HFL/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 服氣精義論
+  date: '2015-08-29 00:54:43.508025'
+  source:
+    repository: kanripo
+    path: KR5c0227
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+  edition:
+    short: HFL
+    label: 【正統道藏・涵芬樓版】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR5c0227_000-HFL.yaml, hash: 'sha256:195ba4ce3a0688fa25cc6d5d64971eeb4f9a0bbae88881b9e167630a6dbe0ff5'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR5c0227_000-HFL.markers.yaml, hash: 'sha256:8639da645866cc293bbc8c03c0c284f3e5c0f17c83df1ab9b64db00726ff5d6a'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR5c0227_HFL_000-001a
+    span:
+    - body
+    - 0
+    - 3603
+  label: juan 000
+  type: section
+  level: 1
+hash: sha256:46a0469b82ce548fc4c02414f0c5fe7a428913ec505089c661e5e141b5742e6c
